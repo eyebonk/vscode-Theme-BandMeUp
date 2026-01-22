@@ -1,0 +1,40 @@
+{
+  "name": "bandmeup",
+  "displayName": "BandMeUp",
+  "description": "A dark theme with teal accents - by the creators of BandMeUp.com",
+  "publisher": "eyebonk",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.67.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "VSCode",
+    "Themes",
+    "dark",
+    "teal",
+    "BandMeUp",
+    "band",
+    "music"
+  ],
+  "homepage": "https://bandmeup.com",
+  "bugs": {
+    "url": "https://github.com/eyebonk/vscode-Theme-BandMeUp/issues"
+  },
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eyebonk/vscode-Theme-BandMeUp.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "BandMeUp",
+        "uiTheme": "vs-dark",
+        "path": "./themes/BandMeUp-color-theme.json"
+      }
+    ]
+  }
+}
